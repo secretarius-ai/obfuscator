@@ -2,6 +2,12 @@
 
 *Synthèse durable — mise à jour 2026-09-02. Les détails sont dans les rapports `artifacts/*.md` et le notebook (marqueurs `cellule N`, journal daté cellule 35).*
 
+> **Fil d'origine** : la session DSH `session-98618298-4757-4f2d-b0d8-425cdb440146`
+> (« AloePri », 100 127 événements) a été archivée le 2026-11-10 ; sauvegarde brute
+> dans `/home/mauceric/Documents-sauvegardes/aloe-pri-session-98618298-4757-4f2d-b0d8-425cdb440146.jsonl.zstd`
+> (SHA-256 `f6d6fa93…`). La méthode et les résultats vivent dans ce dépôt : `README.md`,
+> `docs/`, `artifacts/`, `notebooks/`, `aloepri/`, `modal_app.py`.
+
 ## Ce que c'est
 Implémentation d'**AloePri** (arXiv 2603.01499) : inférence LLM confidentielle par
 obfuscation covariante (transformations de données ET de poids), pour
