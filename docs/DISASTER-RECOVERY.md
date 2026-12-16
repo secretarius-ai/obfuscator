@@ -14,7 +14,7 @@ intact** (source de vérité du code et de la procédure).
 
 | Ressource | Survit ? | Source |
 |---|---|---|
-| Code (`modal_app.py`, `tools/`, notebooks, docs) | ✅ | GitHub `mauceri/obfuscator` |
+| Code (`modal_app.py`, `tools/`, notebooks, docs) | ✅ | GitHub `secretarius-ai/obfuscator` |
 | Paramètres et mesures | ✅ | notebook `aloepri_procedure.ipynb` (journal), `STATUS.md`, `docs/` |
 | Modèles **clairs** Qwen3-14B/8B | ✅ | HuggingFace (public) |
 | Clé Π (permutation) | ✅ *dérivable* | `random.Random(seed=0).shuffle` — seed documentée |
@@ -26,7 +26,7 @@ intact** (source de vérité du code et de la procédure).
 
 ```bash
 # accès GitHub (repo cloné) + HF (token dans ~/.cache/huggingface/token)
-git clone https://github.com/mauceri/obfuscator.git && cd obfuscator
+git clone https://github.com/secretarius-ai/obfuscator.git && cd obfuscator
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # CLI Modal authentifiée + secret du service (fail-closed)

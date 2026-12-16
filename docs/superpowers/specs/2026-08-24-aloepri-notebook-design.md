@@ -1,7 +1,7 @@
 # Notebook de procédure AloePri (Qwen3-8B, Modal) — design
 
 - **Date** : 2026-08-24
-- **Projet** : obfuscator — https://github.com/mauceri/obfuscator (machine `sanroque`)
+- **Projet** : obfuscator — https://github.com/secretarius-ai/obfuscator (machine `sanroque`)
 - **Statut** : approuvé en session (brainstorming) — prêt pour `writing-plans`
 - **Objectif (1ᵉʳ jalon d'obfuscator)** : un notebook exécutable dont les cellules
   détaillent **point par point** la procédure d'AloePri (arXiv 2603.01499) pour

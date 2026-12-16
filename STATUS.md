@@ -12,7 +12,7 @@
 Implémentation d'**AloePri** (arXiv 2603.01499) : inférence LLM confidentielle par
 obfuscation covariante (transformations de données ET de poids), pour
 **Qwen3-8B**, servie sur **Modal**. Machine `sanroque`, repo
-`github.com/mauceri/obfuscator`. Venv : `~/Secretarius/Wiki_LM/.venv` ;
+`github.com/secretarius-ai/obfuscator`. Venv : `~/Secretarius/Wiki_LM/.venv` ;
 CLI Modal : `~/modal-venv/bin/modal`.
 
 ## Ce qui est fait

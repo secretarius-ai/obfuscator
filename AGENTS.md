@@ -21,7 +21,7 @@ Les trois exigences cœur du papier :
 ## Contexte
 
 - Machine : `sanroque`
-- Dépôt : https://github.com/mauceri/obfuscator
+- Dépôt : https://github.com/secretarius-ai/obfuscator
 - Application cible (hypothèse à confirmer) : réutiliser AloePri pour obfusquer
   **Qwen3-8B** (évoqué lors d'une session précédente).
 

@@ -37,7 +37,7 @@ sur la machine qui héberge Secretarius (ici `sanroque`), une démo fonctionnell
 ## 2. Installation du dépôt
 
 ```bash
-git clone https://github.com/mauceri/obfuscator.git
+git clone https://github.com/secretarius-ai/obfuscator.git
 cd obfuscator
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
